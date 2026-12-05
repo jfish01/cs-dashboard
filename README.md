@@ -9,6 +9,10 @@ It's modeled on the system I ran for an $8M book of business, and it's built as 
 ![Tabs at a glance](screenshots/tabs.png)
 
 ## Highlights
+- **Plan ahead for capacity.** The morning Plan window looks past today: the next workday, this week, next week, the next 2 or 4 weeks, or any dates. It shows meetings, task load and free time by day, flags days over capacity, lists renewals, notice dates, EBRs and go-lives coming up, and suggests what to move, which prep tasks to add, where to block focus time and which meetings to reschedule. A look-ahead agent skill can review the same period and write its own plan.
+- **Customer-facing dashboards, safely shared.** A Customer Views hub builds customer-ready pages (adoption and usage, value realized, implementation status, support summary, QBR summary, mutual action plan) from customer-safe data only. Every view passes a safety check for internal terms, waits for my approval, and is tracked in a register. Shared views can refresh on a weekly or monthly schedule into the same file, so the customer's link never changes, with an approval queue on the Focus tab and a Refresh now button for on-request updates.
+- **Did it work?** Play results show the save rate, lift over similar accounts and NRR change for every play and automation. A health score check compares past health scores with what actually happened at renewal, and forecast accuracy grades each quarter's commit against what closed.
+- **Mutual plans and exec escalations.** A customer plan (mutual action plan or ROI one-pager) ready to share after approval, and an escalation log with who, when, why, next step and status that feeds the Friday manager report.
 - **One triage queue across every source.** Urgent items from email, Teams, Intercom, PagerDuty, NetSuite, Sales Navigator, DocuSign, news, Jira and Gong in one ranked list. Signals about the same account and topic are deduplicated into one item, so an export bug that shows up in an email, a Teams message and an Intercom ticket is one row with three sources.
 - **Friday manager report, ready for approval.** Every Friday morning the agent builds a renewal forecast, risk list and expansion list for my manager and puts it at the top of the Focus tab. I edit and approve it; nothing is sent on its own.
 - **Monday news scan.** Every Monday the agent reads Google Alerts and news feeds for all accounts, flags risk and opportunity stories (funding, layoffs, acquisitions, new leaders) and writes a brief with what to do about each.
@@ -34,34 +38,50 @@ It's modeled on the system I ran for an $8M book of business, and it's built as 
 - **Multi-step actions.** "Start EBR/QBR" builds an 8-slide PowerPoint and a PDF one-pager from the account's data and lays out a dated prep checklist. Also: Renewal package, Demo / POC launch, 30/60/90 Risk recovery plan, and Business case + exec brief.
 - **Settings controls the engine.** Take action rules and checklists, plays by scenario, automations (on/off and autonomy), risk rules and health weights, schedule and guardrails, goals and comp plan, tone, and what the agent may read and write in each source. Every change updates the dashboard live and is logged.
 - **Commission tracker.** Earned to date, projected payout from weighted pipeline, accelerators and the retention bonus, next to quota.
-- **Fast to navigate.** Sub tabs break up the busiest pages, the tab bar stays pinned as you scroll, Ctrl+K jumps to any account, task or action, and every KPI drills down to the accounts behind it. Each account has a unified timeline of calls, emails, meetings, tickets, CTAs, tasks and EBRs.
+- **Fast to navigate.** A two-row tab bar groups the pages (Focus, Accounts, Revenue, Adoption, Voice of Customer, Agent, Settings), sub tabs break up the busiest pages, the tab bar stays pinned as you scroll, Ctrl+K jumps to any account, task or action, and every KPI drills down to the accounts behind it. Each account has a unified timeline of calls, emails, meetings, tickets, CTAs, tasks and EBRs.
 
 ## What it does
 
 | View | What it answers |
 |---|---|
-| **Focus** | What do I do today? Manager report for approval, meetings and inbox, ranked queue, the cross-source triage list, this week's actions, recovery plans, risk and coverage gaps (with the PTO handoff pack), growth |
+| **Focus** | What do I do today, and what is coming? Plan ahead for any future dates, the manager report for approval, meetings and inbox, ranked queue, the cross-source triage list, this week's actions, recovery plans, risk and coverage gaps (with the PTO handoff pack), growth, and customer views waiting for approval |
 | **Tasks** | What's due, what's late, and is my day realistic? Top 3, 2-week plan, priority matrix |
 | **Initiatives** | Which internal projects am I driving, and are they on track? Milestones, linked tasks, sponsor updates |
 | **My KPIs** | Am I on track this quarter? Scorecard, quota and pipeline, commission, activity |
 | **Book Overview** | How healthy is my book? ARR by tier, health mix, health vs. renewal timing, and account news and alerts |
-| **Renewals** | What's renewing, when, and how risky is it? Readiness, forecast calls, contracts and signatures, notice dates and billing |
+| **Renewals** | What's renewing, when, and how risky is it? Readiness, forecast calls and forecast accuracy, contracts and signatures, notice dates and billing |
 | **Implementations** | Which launches are on track? Lifecycle and Gross Time to Launch, UAT, hypercare, add-on launches, risks and integrations |
-| **Health & Usage** | Who's adopting, who's slipping, and which features are underused? By account, location, department and user, plus predicted churn risk |
+| **Health & Usage** | Who's adopting, who's slipping, and which features are underused? By account, location, department and user, plus predicted churn risk, and a health score check against real renewal outcomes |
 | **Forecast & Pipeline** | GRR/NRR forecast, whitespace by product, every expansion opportunity, deal hygiene and the CSQLs I've handed to Sales |
 | **Adoption vs Plan** | Is usage meeting the targets customers agreed to in their success plan? Training and certification from Skilljar |
 | **Adoption Programs** | Which programs are running, where each account stands, who to enroll next, and what's working |
-| **Success Plans** | Plan status, milestones, measured goals and the next step for every account |
+| **Success Plans** | Plan status, milestones, measured goals, the next step for every account, a mutual customer plan and customer-facing views |
 | **NPS** | Sentiment trends, detractors to follow up, promoters to ask for references |
 | **Support & Jira** | Open engineering tickets, ticket spikes and trends, Intercom conversations and PagerDuty incidents by account |
-| **Automations** | CTAs, email and in-app nudges, coverage by account and the agent's automations |
+| **Automations** | CTAs, email and in-app nudges, coverage by account and play results: did each play work? |
 | **EBR / QBR** | Which business reviews to schedule, prioritized by churn risk |
-| **Stakeholders** | Executive, manager and end-user coverage, the multi-threading score and Sales Navigator changes for each account |
+| **Stakeholders** | Executive, manager and end-user coverage, the multi-threading score and Sales Navigator changes for each account, and exec escalations |
 | **AI Impact** | What is the AI doing for my book? Hours saved, workflow quality, impact by account, agent accuracy and the improvement log |
 | **Data Sources** | Where every number comes from, and when each source last synced |
 | **Settings** | How the engine and the agent behave: actions, agent automations and skills, plays, rules, schedule, goals, tone and sources |
 
 ## Screenshots
+
+| Plan ahead: capacity for any future dates | Customer Views: build, approve and share |
+|---|---|
+| ![Plan ahead](screenshots/plan-ahead.png) | ![Customer views](screenshots/customer-views.png) |
+
+| Forecast accuracy: commit vs what closed | Health score check |
+|---|---|
+| ![Forecast accuracy](screenshots/forecast-accuracy.png) | ![Score check](screenshots/score-check.png) |
+
+| Customer plan | Exec escalations |
+|---|---|
+| ![Customer plan](screenshots/customer-plan.png) | ![Escalations](screenshots/escalations.png) |
+
+| Play results: did it work? |  |
+|---|---|
+| ![Play results](screenshots/play-results.png) |  |
 
 | Triage: one list from every source, deduplicated | Weekly manager report for approval |
 |---|---|
@@ -163,7 +183,7 @@ It's modeled on the system I ran for an $8M book of business, and it's built as 
 - One self-contained web page (vanilla JavaScript and SVG charts, no frameworks), published as a Claude artifact.
 - Designed by me: health model, risk rules, plays, KPIs, task system, adoption programs, success-plan logic and action playbooks. Code built with [Claude](https://claude.ai).
 - Data sources modeled: Salesforce, Gainsight, NetSuite, Pendo, Jira, Gong, Smartsheet, Gmail, Google Calendar, Microsoft Teams, Intercom, PagerDuty, LinkedIn Sales Navigator, DocuSign, Google Alerts and Skilljar.
-- An agent layer built on Claude Code: a code-first sweep finds changes, and Claude is called only for judgment through a library of 21 skills (email and message triage, meeting briefs, renewal prep, billing follow-up, incident comms, champion change, deal hygiene, daily digest, Monday news scan, Friday manager report, PTO handoff). Settings is the agent's rulebook.
+- An agent layer built on Claude Code: a code-first sweep finds changes, and Claude is called only for judgment through a library of 22 skills (email and message triage, meeting briefs, renewal prep, billing follow-up, incident comms, champion change, deal hygiene, daily digest, Monday news scan, Friday manager report, PTO handoff, look-ahead). Settings is the agent's rulebook.
 
 ## About
 Built by **James Fisher**: Customer Success, retention, adoption and account growth.
