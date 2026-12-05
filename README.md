@@ -9,6 +9,11 @@ It's modeled on the system I ran for an $8M book of business, and it's built as 
 ![Tabs at a glance](screenshots/tabs.png)
 
 ## Highlights
+- **AI Impact, measured.** A tab that shows what the AI does and what it's worth: hours saved per month, AI actions, drafts used as-is, risk alert precision, early-warning lead time and time per account before vs. after AI. Every workflow lists its skill, autonomy, minutes saved per run and acceptance rate, with an improvement log so changes are documented and reusable.
+- **Recovery plans for at-risk accounts.** A mutual action plan agreed with the customer: our actions and theirs with owners and dates, exit criteria measured from where the account started, weekly updates, escalation and a suggested next step for every plan. The dashboard also suggests which accounts need a plan.
+- **Predictive churn model and defensible risk calls.** A churn probability for every account from 11 weighted signals, shown next to the rule-based risk so hidden risk stands out, with the top reasons and a backtest. One click writes a risk memo for leadership: the call, the evidence with sources, what would change my mind, the plan and the asks.
+- **Full-cycle launches.** One owner from contract to adoption: a lifecycle view from scoping through UAT, go-live and hypercare, Gross Time to Launch (contract signed to go-live) against target, a UAT tracker with pass rates, defects and sign-off, and hypercare exit criteria before an account moves to the adoption motion.
+- **Add-on launches and CSQLs.** Expansion I surface goes to Sales as a CSQL with the evidence; the dashboard tracks acceptance, pipeline sourced and wins. When an add-on closes, it gets its own short launch plan so new products get adopted, not just sold.
 - **An AI agent that works the book.** One click runs a sweep across every source. Plain code finds what changed (new customer emails, usage drops, risk changes, upcoming meetings and renewals), then a Claude agent runs the matching automations: 19 rules such as churn signal, competitor mention, inactive power user and renewal windows. Each rule has its own autonomy level (Auto, Draft or Alert). The agent logs every action with a reason, writes a daily digest, and never sends anything to a customer without my approval.
 - **Multi-location accounts, down to the user.** A global Account and Location filter scopes every tab to one site or a group of sites. Usage breaks down by account, location, department and named user, so I can see which branch is slipping and which power user went quiet.
 - **Renewal readiness.** Eight things every renewal needs, each with a "done by" point counting down from 120 days, plus forecast calls with reasons, price uplift tracking and a churn and downsell log.
@@ -27,15 +32,15 @@ It's modeled on the system I ran for an $8M book of business, and it's built as 
 
 | View | What it answers |
 |---|---|
-| **Focus** | What do I do today? Meetings and inbox, ranked queue, this week's actions, risk and coverage gaps, growth |
+| **Focus** | What do I do today? Meetings and inbox, ranked queue, this week's actions, recovery plans, risk and coverage gaps, growth |
 | **Tasks** | What's due, what's late, and is my day realistic? Top 3, 2-week plan, priority matrix |
 | **Initiatives** | Which internal projects am I driving, and are they on track? Milestones, linked tasks, sponsor updates |
 | **My KPIs** | Am I on track this quarter? Scorecard, quota and pipeline, commission, activity |
 | **Book Overview** | How healthy is my book? ARR by tier, health mix, health vs. renewal timing |
 | **Renewals** | What's renewing, when, and how risky is it? |
-| **Implementations** | Which onboardings are on track? Phases, milestones, integrations, risks, Pendo onboarding |
-| **Health & Usage** | Who's adopting, who's slipping, and which features are underused? By account, location, department and user |
-| **Forecast & Pipeline** | GRR/NRR forecast, whitespace by product and every expansion opportunity |
+| **Implementations** | Which launches are on track? Lifecycle and Gross Time to Launch, UAT, hypercare, add-on launches, risks and integrations |
+| **Health & Usage** | Who's adopting, who's slipping, and which features are underused? By account, location, department and user, plus predicted churn risk |
+| **Forecast & Pipeline** | GRR/NRR forecast, whitespace by product, every expansion opportunity and the CSQLs I've handed to Sales |
 | **Adoption vs Plan** | Is usage meeting the targets customers agreed to in their success plan? |
 | **Adoption Programs** | Which programs are running, where each account stands, who to enroll next, and what's working |
 | **Success Plans** | Plan status, milestones and the next step for every account |
@@ -44,9 +49,30 @@ It's modeled on the system I ran for an $8M book of business, and it's built as 
 | **Automations** | CTAs, email and in-app nudges, coverage by account and the agent's automations |
 | **EBR / QBR** | Which business reviews to schedule, prioritized by churn risk |
 | **Stakeholders** | Executive, manager and end-user coverage for each account |
+| **AI Impact** | What is the AI doing for my book? Hours saved, workflow quality, impact by account and the improvement log |
 | **Settings** | How the engine and the agent behave: actions, agent automations and skills, plays, rules, schedule, goals, tone and sources |
 
 ## Screenshots
+
+| AI Impact: hours saved and time per account | AI workflows and quality |
+|---|---|
+| ![AI Impact](screenshots/ai-impact.png) | ![AI workflows](screenshots/ai-workflows.png) |
+
+| Recovery plans | A recovery plan on the account |
+|---|---|
+| ![Recovery plans](screenshots/recovery-plans.png) | ![Recovery plan](screenshots/recovery-drawer.png) |
+
+| Predictive churn model | Risk memo |
+|---|---|
+| ![Predicted risk](screenshots/predicted-risk.png) | ![Risk memo](screenshots/risk-memo.png) |
+
+| Launch lifecycle and Gross Time to Launch | Hypercare |
+|---|---|
+| ![Launch lifecycle](screenshots/launch-lifecycle.png) | ![Hypercare](screenshots/hypercare.png) |
+
+| CSQLs handed to Sales | Add-on launches |
+|---|---|
+| ![CSQLs](screenshots/csqls.png) | ![Add-on launches](screenshots/addon-launches.png) |
 
 | The agent: automations and autonomy | Renewal readiness |
 |---|---|
