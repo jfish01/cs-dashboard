@@ -9,12 +9,20 @@ It's modeled on the system I ran for an $8M book of business, and it's built as 
 ![Tabs at a glance](screenshots/tabs.png)
 
 ## Highlights
+- **One triage queue across every source.** Urgent items from email, Teams, Intercom, PagerDuty, NetSuite, Sales Navigator, DocuSign, news, Jira and Gong in one ranked list. Signals about the same account and topic are deduplicated into one item, so an export bug that shows up in an email, a Teams message and an Intercom ticket is one row with three sources.
+- **Friday manager report, ready for approval.** Every Friday morning the agent builds a renewal forecast, risk list and expansion list for my manager and puts it at the top of the Focus tab. I edit and approve it; nothing is sent on its own.
+- **Monday news scan.** Every Monday the agent reads Google Alerts and news feeds for all accounts, flags risk and opportunity stories (funding, layoffs, acquisitions, new leaders) and writes a brief with what to do about each.
+- **Multi-threading score and Sales Navigator alerts.** Contacts engaged in the last 90 days for every account (a score of 1 means single-threaded), plus job changes and new executives from LinkedIn Sales Navigator, each with a play and a draft.
+- **Revenue hygiene.** Billing issues from NetSuite (failed payments, past due, disputes, overages), order forms stuck in DocuSign, auto-renew notice dates, and stale or slipping Salesforce opportunities, each with a drafted follow-up.
+- **Support and incidents.** Intercom conversations past their reply target and PagerDuty incidents that touched my accounts, with a proactive note drafted for each affected customer.
+- **Goals that feed the QBR.** A goal tracker for every success plan (baseline, current, target) that flows straight into the generated QBR deck, plus Skilljar training data next to product usage.
+- **PTO handoff pack, data freshness and agent accuracy.** One printable page per account for whoever covers me, the last sync time of every source so I know when data is stale, and a record of how often I approve, edit or reject the agent's drafts so I can tune its skills.
 - **AI Impact, measured.** A tab that shows what the AI does and what it's worth: hours saved per month, AI actions, drafts used as-is, risk alert precision, early-warning lead time and time per account before vs. after AI. Every workflow lists its skill, autonomy, minutes saved per run and acceptance rate, with an improvement log so changes are documented and reusable.
 - **Recovery plans for at-risk accounts.** A mutual action plan agreed with the customer: our actions and theirs with owners and dates, exit criteria measured from where the account started, weekly updates, escalation and a suggested next step for every plan. The dashboard also suggests which accounts need a plan.
 - **Predictive churn model and defensible risk calls.** A churn probability for every account from 11 weighted signals, shown next to the rule-based risk so hidden risk stands out, with the top reasons and a backtest. One click writes a risk memo for leadership: the call, the evidence with sources, what would change my mind, the plan and the asks.
 - **Full-cycle launches.** One owner from contract to adoption: a lifecycle view from scoping through UAT, go-live and hypercare, Gross Time to Launch (contract signed to go-live) against target, a UAT tracker with pass rates, defects and sign-off, and hypercare exit criteria before an account moves to the adoption motion.
 - **Add-on launches and CSQLs.** Expansion I surface goes to Sales as a CSQL with the evidence; the dashboard tracks acceptance, pipeline sourced and wins. When an add-on closes, it gets its own short launch plan so new products get adopted, not just sold.
-- **An AI agent that works the book.** One click runs a sweep across every source. Plain code finds what changed (new customer emails, usage drops, risk changes, upcoming meetings and renewals), then a Claude agent runs the matching automations: 19 rules such as churn signal, competitor mention, inactive power user and renewal windows. Each rule has its own autonomy level (Auto, Draft or Alert). The agent logs every action with a reason, writes a daily digest, and never sends anything to a customer without my approval.
+- **An AI agent that works the book.** One click runs a sweep across every source. Plain code finds what changed (new customer emails, usage drops, risk changes, upcoming meetings and renewals), then a Claude agent runs the matching automations: 30 rules such as churn signal, competitor mention, urgent Teams message, billing issue, champion change, deal hygiene and renewal windows. Each rule has its own autonomy level (Auto, Draft or Alert). The agent logs every action with a reason, writes a daily digest, and never sends anything to a customer without my approval.
 - **Multi-location accounts, down to the user.** A global Account and Location filter scopes every tab to one site or a group of sites. Usage breaks down by account, location, department and named user, so I can see which branch is slipping and which power user went quiet.
 - **Renewal readiness.** Eight things every renewal needs, each with a "done by" point counting down from 120 days, plus forecast calls with reasons, price uplift tracking and a churn and downsell log.
 - **Notepad and Initiatives.** A notepad on the Focus tab turns quick notes into suggested tasks, risks and expansion signals at end of day. An Initiatives tab tracks internal projects with milestones, linked tasks and sponsor updates.
@@ -32,27 +40,60 @@ It's modeled on the system I ran for an $8M book of business, and it's built as 
 
 | View | What it answers |
 |---|---|
-| **Focus** | What do I do today? Meetings and inbox, ranked queue, this week's actions, recovery plans, risk and coverage gaps, growth |
+| **Focus** | What do I do today? Manager report for approval, meetings and inbox, ranked queue, the cross-source triage list, this week's actions, recovery plans, risk and coverage gaps (with the PTO handoff pack), growth |
 | **Tasks** | What's due, what's late, and is my day realistic? Top 3, 2-week plan, priority matrix |
 | **Initiatives** | Which internal projects am I driving, and are they on track? Milestones, linked tasks, sponsor updates |
 | **My KPIs** | Am I on track this quarter? Scorecard, quota and pipeline, commission, activity |
-| **Book Overview** | How healthy is my book? ARR by tier, health mix, health vs. renewal timing |
-| **Renewals** | What's renewing, when, and how risky is it? |
+| **Book Overview** | How healthy is my book? ARR by tier, health mix, health vs. renewal timing, and account news and alerts |
+| **Renewals** | What's renewing, when, and how risky is it? Readiness, forecast calls, contracts and signatures, notice dates and billing |
 | **Implementations** | Which launches are on track? Lifecycle and Gross Time to Launch, UAT, hypercare, add-on launches, risks and integrations |
 | **Health & Usage** | Who's adopting, who's slipping, and which features are underused? By account, location, department and user, plus predicted churn risk |
-| **Forecast & Pipeline** | GRR/NRR forecast, whitespace by product, every expansion opportunity and the CSQLs I've handed to Sales |
-| **Adoption vs Plan** | Is usage meeting the targets customers agreed to in their success plan? |
+| **Forecast & Pipeline** | GRR/NRR forecast, whitespace by product, every expansion opportunity, deal hygiene and the CSQLs I've handed to Sales |
+| **Adoption vs Plan** | Is usage meeting the targets customers agreed to in their success plan? Training and certification from Skilljar |
 | **Adoption Programs** | Which programs are running, where each account stands, who to enroll next, and what's working |
-| **Success Plans** | Plan status, milestones and the next step for every account |
+| **Success Plans** | Plan status, milestones, measured goals and the next step for every account |
 | **NPS** | Sentiment trends, detractors to follow up, promoters to ask for references |
-| **JIRA Tickets** | Open engineering tickets, ticket spikes and trends by account |
+| **Support & Jira** | Open engineering tickets, ticket spikes and trends, Intercom conversations and PagerDuty incidents by account |
 | **Automations** | CTAs, email and in-app nudges, coverage by account and the agent's automations |
 | **EBR / QBR** | Which business reviews to schedule, prioritized by churn risk |
-| **Stakeholders** | Executive, manager and end-user coverage for each account |
-| **AI Impact** | What is the AI doing for my book? Hours saved, workflow quality, impact by account and the improvement log |
+| **Stakeholders** | Executive, manager and end-user coverage, the multi-threading score and Sales Navigator changes for each account |
+| **AI Impact** | What is the AI doing for my book? Hours saved, workflow quality, impact by account, agent accuracy and the improvement log |
+| **Data Sources** | Where every number comes from, and when each source last synced |
 | **Settings** | How the engine and the agent behave: actions, agent automations and skills, plays, rules, schedule, goals, tone and sources |
 
 ## Screenshots
+
+| Triage: one list from every source, deduplicated | Weekly manager report for approval |
+|---|---|
+| ![Triage](screenshots/triage.png) | ![Manager report](screenshots/manager-report.png) |
+
+| Monday news brief | Multi-threading score |
+|---|---|
+| ![News and alerts](screenshots/news-alerts.png) | ![Multi-threading](screenshots/multithread.png) |
+
+| Sales Navigator alerts | Deal hygiene |
+|---|---|
+| ![Sales Navigator](screenshots/salesnav.png) | ![Deal hygiene](screenshots/deal-hygiene.png) |
+
+| Contracts and signatures | Billing |
+|---|---|
+| ![DocuSign](screenshots/docusign.png) | ![Billing](screenshots/billing.png) |
+
+| Intercom conversations | Incidents |
+|---|---|
+| ![Intercom](screenshots/intercom.png) | ![Incidents](screenshots/incidents.png) |
+
+| Success plan goals | Skilljar training |
+|---|---|
+| ![Goal tracker](screenshots/goal-tracker.png) | ![Skilljar](screenshots/skilljar.png) |
+
+| PTO handoff pack | One page per account |
+|---|---|
+| ![PTO handoff](screenshots/pto-handoff.png) | ![PTO page](screenshots/pto-page.png) |
+
+| Agent accuracy | Data freshness |
+|---|---|
+| ![Agent accuracy](screenshots/agent-accuracy.png) | ![Data freshness](screenshots/data-freshness.png) |
 
 | AI Impact: hours saved and time per account | AI workflows and quality |
 |---|---|
@@ -121,8 +162,8 @@ It's modeled on the system I ran for an $8M book of business, and it's built as 
 ## How it's built
 - One self-contained web page (vanilla JavaScript and SVG charts, no frameworks), published as a Claude artifact.
 - Designed by me: health model, risk rules, plays, KPIs, task system, adoption programs, success-plan logic and action playbooks. Code built with [Claude](https://claude.ai).
-- Data sources modeled: Salesforce, Gainsight, NetSuite, Pendo, Jira, Gong, Smartsheet, Gmail and Google Calendar.
-- An agent layer built on Claude Code: a code-first sweep finds changes, and Claude is called only for judgment through a library of skills (email triage, meeting briefs, renewal prep, risk plays, daily digest). Settings is the agent's rulebook.
+- Data sources modeled: Salesforce, Gainsight, NetSuite, Pendo, Jira, Gong, Smartsheet, Gmail, Google Calendar, Microsoft Teams, Intercom, PagerDuty, LinkedIn Sales Navigator, DocuSign, Google Alerts and Skilljar.
+- An agent layer built on Claude Code: a code-first sweep finds changes, and Claude is called only for judgment through a library of 21 skills (email and message triage, meeting briefs, renewal prep, billing follow-up, incident comms, champion change, deal hygiene, daily digest, Monday news scan, Friday manager report, PTO handoff). Settings is the agent's rulebook.
 
 ## About
 Built by **James Fisher**: Customer Success, retention, adoption and account growth.
