@@ -9,6 +9,10 @@ It's modeled on the system I ran for an $8M book of business, and it's built as 
 ![Tabs at a glance](screenshots/tabs.png)
 
 ## Highlights
+- **An AI agent that works the book.** One click runs a sweep across every source. Plain code finds what changed (new customer emails, usage drops, risk changes, upcoming meetings and renewals), then a Claude agent runs the matching automations: 19 rules such as churn signal, competitor mention, inactive power user and renewal windows. Each rule has its own autonomy level (Auto, Draft or Alert). The agent logs every action with a reason, writes a daily digest, and never sends anything to a customer without my approval.
+- **Multi-location accounts, down to the user.** A global Account and Location filter scopes every tab to one site or a group of sites. Usage breaks down by account, location, department and named user, so I can see which branch is slipping and which power user went quiet.
+- **Renewal readiness.** Eight things every renewal needs, each with a "done by" point counting down from 120 days, plus forecast calls with reasons, price uplift tracking and a churn and downsell log.
+- **Notepad and Initiatives.** A notepad on the Focus tab turns quick notes into suggested tasks, risks and expansion signals at end of day. An Initiatives tab tracks internal projects with milestones, linked tasks and sponsor updates.
 - **Today's Queue, ranked.** Every item that needs me today (tasks, meetings to prep, emails waiting on a reply, overdue CTAs, tickets past SLA, renewals, implementation blockers, growth plays) in one list, scored by urgency, ARR at stake, renewal risk and days overdue. Each row shows the impact, who to contact and when they were last touched, what's due and how long it takes.
 - **Calendar and inbox.** Today's customer meetings with an auto-built brief for each, and the customer emails waiting on my reply with a drafted response.
 - **Time management built in.** A Tasks tab with a daily Top 3, a capacity bar against my working hours, a 2-week drag-and-drop plan and a priority matrix. A morning "Plan my day" step and an end-of-day review roll unfinished work forward and flag what keeps slipping.
@@ -25,11 +29,12 @@ It's modeled on the system I ran for an $8M book of business, and it's built as 
 |---|---|
 | **Focus** | What do I do today? Meetings and inbox, ranked queue, this week's actions, risk and coverage gaps, growth |
 | **Tasks** | What's due, what's late, and is my day realistic? Top 3, 2-week plan, priority matrix |
+| **Initiatives** | Which internal projects am I driving, and are they on track? Milestones, linked tasks, sponsor updates |
 | **My KPIs** | Am I on track this quarter? Scorecard, quota and pipeline, commission, activity |
 | **Book Overview** | How healthy is my book? ARR by tier, health mix, health vs. renewal timing |
 | **Renewals** | What's renewing, when, and how risky is it? |
 | **Implementations** | Which onboardings are on track? Phases, milestones, integrations, risks, Pendo onboarding |
-| **Health & Usage** | Who's adopting, who's slipping, and which features are underused? |
+| **Health & Usage** | Who's adopting, who's slipping, and which features are underused? By account, location, department and user |
 | **Forecast & Pipeline** | GRR/NRR forecast, whitespace by product and every expansion opportunity |
 | **Adoption vs Plan** | Is usage meeting the targets customers agreed to in their success plan? |
 | **Adoption Programs** | Which programs are running, where each account stands, who to enroll next, and what's working |
@@ -39,9 +44,21 @@ It's modeled on the system I ran for an $8M book of business, and it's built as 
 | **Automations** | CTAs, email and in-app nudges, coverage by account and the agent's automations |
 | **EBR / QBR** | Which business reviews to schedule, prioritized by churn risk |
 | **Stakeholders** | Executive, manager and end-user coverage for each account |
-| **Settings** | How the engine behaves: actions, plays, automations, rules, schedule, goals, tone and sources |
+| **Settings** | How the engine and the agent behave: actions, agent automations and skills, plays, rules, schedule, goals, tone and sources |
 
 ## Screenshots
+
+| The agent: automations and autonomy | Renewal readiness |
+|---|---|
+| ![Agent](screenshots/agent-settings.png) | ![Renewal readiness](screenshots/renewals-readiness.png) |
+
+| Usage by location | Usage by named user |
+|---|---|
+| ![Usage by location](screenshots/usage-by-location.png) | ![Usage by user](screenshots/usage-by-user.png) |
+
+| Initiatives |  |
+|---|---|
+| ![Initiatives](screenshots/initiatives.png) |  |
 
 | Focus: meetings, inbox and Today's Queue | Today's Queue, ranked |
 |---|---|
@@ -79,7 +96,7 @@ It's modeled on the system I ran for an $8M book of business, and it's built as 
 - One self-contained web page (vanilla JavaScript and SVG charts, no frameworks), published as a Claude artifact.
 - Designed by me: health model, risk rules, plays, KPIs, task system, adoption programs, success-plan logic and action playbooks. Code built with [Claude](https://claude.ai).
 - Data sources modeled: Salesforce, Gainsight, NetSuite, Pendo, Jira, Gong, Smartsheet, Gmail and Google Calendar.
-- Runs alongside a CS Agent Playbook that defines the agent's hourly sweep, rules, guardrails and automations.
+- An agent layer built on Claude Code: a code-first sweep finds changes, and Claude is called only for judgment through a library of skills (email triage, meeting briefs, renewal prep, risk plays, daily digest). Settings is the agent's rulebook.
 
 ## About
 Built by **James Fisher**: Customer Success, retention, adoption and account growth.
